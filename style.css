@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #ffb6c1;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+.active {
+    display: block;
+}
+
+h1 {
+    color: #d63384;
+}
+
+button {
+    padding: 10px 25px;
+    margin: 15px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4b7d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff1e5a;
+}
+
+/* Decorations */
+.leftDecor, .rightDecor {
+    position: fixed;
+    top: 30%;
+    font-size: 40px;
+}
+
+.leftDecor {
+    left: 10px;
+}
+
+.rightDecor {
+    right: 10px;
+}
+
+/* Letter Frame */
+.letterPage {
+    background: #ffc0cb;
+}
+
+.frame {
+    background: #f8f1e9;
+    width: 450px;
+    max-width: 90%;
+    margin: 80px auto;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    text-align: left;
+    line-height: 1.8;
+    font-family: "Georgia", serif;
+}
+
